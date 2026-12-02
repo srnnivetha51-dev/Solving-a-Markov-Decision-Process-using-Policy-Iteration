@@ -325,7 +325,7 @@ Thus, the Policy Iteration algorithm was successfully implemented using the Gymn
 
 ## Inference
 
-Policy evaluation calculates the value of each state under the current policy. Policy improvement selects the best action based on the estimated state values. The algorithm repeats these steps until the policy becomes stable. The optimal policy guides the agent toward the goal while avoiding holes as much as possible.
+Policy evaluation calculates the value of each state based on the current policy, while policy improvement selects the best possible action using the estimated state values. These two steps are repeated until the policy becomes stable. The value function helps the agent identify the most rewarding states and make better decisions. Through repeated evaluation and improvement, the agent learns an optimal path to reach the goal while avoiding holes and maximizing the expected cumulative reward. The 4 × 4 grid representation makes it easier to understand the state values and selected actions. Thus, Policy Iteration is an effective Dynamic Programming technique for finding an optimal policy in the Gymnasium FrozenLake-v1 environment.
 
 
 
